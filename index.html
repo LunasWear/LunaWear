@@ -1,0 +1,3180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Wear | Moda com Alma - Até 50% OFF</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/x-icon" href="imagens/Logo.webp">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Paleta de cores Luna Wear - Bege, Branco, Marrom */
+        :root {
+            --bege-claro: #F5F1E8;
+            --bege-medio: #E8DFD0;
+            --bege-escuro: #D4C9B8;
+            --marrom-claro: #A68A6F;
+            --marrom-medio: #8B6F47;
+            --marrom-escuro: #5D4C3B;
+            --branco: #FFFFFF;
+            --preto: #1A1A1A;
+            --vermelho-promocao: #D32F2F;
+            --verde-promocao: #388E3C;
+            --sombra: 0 10px 30px rgba(93, 76, 59, 0.08);
+            --sombra-intensa: 0 20px 50px rgba(93, 76, 59, 0.15);
+            --transicao: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+            --borda-arredondada: 20px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--marrom-escuro);
+            background-color: var(--bege-claro);
+            line-height: 1.7;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        /* Promoção Banner */
+        .promo-banner {
+            background: linear-gradient(45deg, var(--vermelho-promocao), #E53935);
+            color: var(--branco);
+            text-align: center;
+            padding: 12px 0;
+            font-weight: 600;
+            font-size: 16px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1001;
+            animation: pulsePromo 2s infinite;
+        }
+
+        @keyframes pulsePromo {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+
+        /* Header Exclusivo */
+        .header-luxe {
+            background: linear-gradient(135deg, var(--branco) 0%, var(--bege-claro) 100%);
+            position: fixed;
+            top: 40px;
+            width: 100%;
+            z-index: 1000;
+            padding: 25px 0;
+            box-shadow: 0 5px 20px rgba(93, 76, 59, 0.05);
+            transition: var(--transicao);
+        }
+
+        .header-luxe.scrolled {
+            padding: 15px 0;
+            backdrop-filter: blur(10px);
+            background: rgba(245, 241, 232, 0.95);
+            top: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(45deg, var(--marrom-medio), var(--marrom-claro));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--bege-claro);
+            font-size: 24px;
+            box-shadow: var(--sombra);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text h1 {
+            font-size: 28px;
+            color: var(--marrom-escuro);
+            line-height: 1;
+        }
+
+        .logo-text span {
+            font-size: 12px;
+            letter-spacing: 3px;
+            color: var(--marrom-claro);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--marrom-escuro);
+            font-weight: 500;
+            font-size: 16px;
+            position: relative;
+            transition: var(--transicao);
+            padding: 5px 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--marrom-medio);
+            left: 0;
+            bottom: 0;
+            transition: var(--transicao);
+        }
+
+        .nav-links a:hover {
+            color: var(--marrom-medio);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .cart-icon-wrapper {
+            position: relative;
+            cursor: pointer;
+        }
+
+        .cart-icon {
+            font-size: 22px;
+            color: var(--marrom-escuro);
+            transition: var(--transicao);
+        }
+
+        .cart-icon:hover {
+            color: var(--marrom-medio);
+            transform: scale(1.1);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--vermelho-promocao);
+            color: var(--branco);
+            font-size: 12px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 24px;
+            color: var(--marrom-escuro);
+            cursor: pointer;
+            transition: var(--transicao);
+        }
+
+        /* HERO SECTION CORRIGIDA */
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 160px;
+            background: linear-gradient(135deg, var(--bege-claro) 0%, var(--branco) 100%);
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            width: 50%;
+            padding-right: 50px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .hero-title {
+            font-size: 64px;
+            color: var(--marrom-escuro);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s forwards 0.3s;
+        }
+
+        .hero-promo {
+            background: linear-gradient(45deg, var(--vermelho-promocao), #E53935);
+            color: var(--branco);
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 24px;
+            margin-bottom: 20px;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s forwards 0.4s;
+            box-shadow: 0 5px 15px rgba(211, 47, 47, 0.3);
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            color: var(--marrom-claro);
+            margin-bottom: 40px;
+            font-weight: 400;
+            max-width: 500px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s forwards 0.5s;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s forwards 0.7s;
+        }
+
+        .btn {
+            padding: 18px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+            transition: var(--transicao);
+            cursor: pointer;
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(45deg, var(--marrom-medio), var(--marrom-claro));
+            color: var(--branco);
+            box-shadow: 0 10px 25px rgba(139, 111, 71, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(139, 111, 71, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--marrom-medio);
+            border: 2px solid var(--marrom-medio);
+        }
+
+        .btn-outline:hover {
+            background: var(--marrom-medio);
+            color: var(--branco);
+            transform: translateY(-5px);
+        }
+
+        .hero-visual {
+            width: 50%;
+            height: 750px;
+            position: relative;
+            border-radius: var(--borda-arredondada);
+            overflow: hidden;
+            box-shadow: var(--sombra-intensa);
+        }
+
+        .hero-slider {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1.5s ease;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        /* CORREÇÃO DAS IMAGENS CORTADAS */
+        .slide-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20% !important;
+            background: linear-gradient(90deg, var(--bege-medio) 0%, var(--bege-claro) 50%, var(--bege-medio) 100%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+
+        .slide-img.loaded {
+            background: none;
+            animation: none;
+        }
+
+        .slide-overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                90deg, 
+                rgba(245,241,232,0.3) 0%,
+                rgba(245,241,232,0.05) 50%,
+                rgba(245,241,232,0) 100%
+            );
+        }
+
+        /* Seção de Categorias Interativa */
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-title h2 {
+            font-size: 48px;
+            color: var(--marrom-escuro);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(45deg, var(--marrom-medio), var(--marrom-claro));
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title p {
+            font-size: 18px;
+            color: var(--marrom-claro);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .categories-section {
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .category-card {
+            background: var(--branco);
+            border-radius: var(--borda-arredondada);
+            overflow: hidden;
+            box-shadow: var(--sombra);
+            transition: var(--transicao);
+            position: relative;
+            height: 500px;
+        }
+
+        .category-card:hover {
+            transform: translateY(-20px);
+            box-shadow: var(--sombra-intensa);
+        }
+
+        .category-img {
+            width: 100%;
+            height: 70%;
+            object-fit: cover;
+            object-position: center 30% !important;
+            transition: var(--transicao);
+            background: linear-gradient(90deg, var(--bege-medio) 0%, var(--bege-claro) 50%, var(--bege-medio) 100%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+
+        .category-img.loaded {
+            background: none;
+            animation: none;
+        }
+
+        .category-card:hover .category-img {
+            transform: scale(1.05);
+        }
+
+        .category-info {
+            padding: 30px;
+            position: relative;
+            z-index: 2;
+            background: var(--branco);
+        }
+
+        .category-info h3 {
+            font-size: 28px;
+            color: var(--marrom-escuro);
+            margin-bottom: 10px;
+        }
+
+        .category-info p {
+            color: var(--marrom-claro);
+            margin-bottom: 20px;
+        }
+
+        .category-link {
+            color: var(--marrom-medio);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transicao);
+            cursor: pointer;
+        }
+
+        .category-link:hover {
+            gap: 15px;
+            color: var(--marrom-escuro);
+        }
+
+        /* Produtos com Design Exclusivo */
+        .products-section {
+            padding: 120px 0;
+            background: linear-gradient(180deg, var(--bege-claro) 0%, var(--branco) 100%);
+        }
+
+        .products-filter {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 12px 30px;
+            border-radius: 50px;
+            background: transparent;
+            border: 2px solid var(--bege-escuro);
+            color: var(--marrom-claro);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transicao);
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--marrom-medio);
+            color: var(--branco);
+            border-color: var(--marrom-medio);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .product-card {
+            background: var(--branco);
+            border-radius: var(--borda-arredondada);
+            overflow: hidden;
+            box-shadow: var(--sombra);
+            transition: var(--transicao);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--sombra-intensa);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: linear-gradient(45deg, var(--vermelho-promocao), #E53935);
+            color: var(--branco);
+            padding: 8px 15px;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 14px;
+            z-index: 2;
+            box-shadow: 0 5px 15px rgba(211, 47, 47, 0.3);
+            animation: pulseBadge 2s infinite;
+        }
+
+        @keyframes pulseBadge {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .product-img-container {
+            height: 350px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top !important;
+            transition: transform 0.8s ease;
+            background: linear-gradient(90deg, var(--bege-medio) 0%, var(--bege-claro) 50%, var(--bege-medio) 100%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+
+        .product-img.loaded {
+            background: none;
+            animation: none;
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.1);
+        }
+
+        .product-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(93, 76, 59, 0.1);
+            opacity: 0;
+            transition: var(--transicao);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-card:hover .product-overlay {
+            opacity: 1;
+        }
+
+        .quick-view-btn {
+            padding: 15px 30px;
+            background: var(--branco);
+            color: var(--marrom-escuro);
+            border-radius: 50px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: var(--transicao);
+        }
+
+        .product-card:hover .quick-view-btn {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .product-info {
+            padding: 30px;
+        }
+
+        .product-title {
+            font-size: 20px;
+            color: var(--marrom-escuro);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .price-container {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin-bottom: 15px;
+        }
+
+        .original-price {
+            font-size: 18px;
+            color: var(--marrom-claro);
+            text-decoration: line-through;
+        }
+
+        .discount-price {
+            font-size: 28px;
+            color: var(--vermelho-promocao);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .discount-tag {
+            background: var(--verde-promocao);
+            color: var(--branco);
+            font-size: 14px;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+
+        .product-sizes {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .size-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid var(--bege-escuro);
+            background: var(--branco);
+            color: var(--marrom-claro);
+            cursor: pointer;
+            transition: var(--transicao);
+            font-weight: 600;
+        }
+
+        .size-btn:hover, .size-btn.active {
+            background: var(--marrom-medio);
+            color: var(--branco);
+            border-color: var(--marrom-medio);
+        }
+
+        .add-to-cart-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(45deg, var(--marrom-medio), var(--marrom-claro));
+            color: var(--branco);
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--transicao);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .add-to-cart-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(139, 111, 71, 0.3);
+        }
+
+        /* Carrinho Flutuante Avançado */
+        .cart-sidebar {
+            position: fixed;
+            top: 0;
+            right: -450px;
+            width: 450px;
+            height: 100vh;
+            background: var(--branco);
+            box-shadow: -10px 0 40px rgba(93, 76, 59, 0.15);
+            z-index: 1100;
+            transition: right 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-sidebar.active {
+            right: 0;
+        }
+
+        .cart-header {
+            padding: 30px;
+            border-bottom: 1px solid var(--bege-medio);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cart-header h3 {
+            font-size: 28px;
+            color: var(--marrom-escuro);
+        }
+
+        .close-cart {
+            font-size: 24px;
+            color: var(--marrom-claro);
+            cursor: pointer;
+            transition: var(--transicao);
+        }
+
+        .close-cart:hover {
+            color: var(--marrom-medio);
+            transform: rotate(90deg);
+        }
+
+        .cart-items {
+            flex: 1;
+            padding: 30px;
+            overflow-y: auto;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--bege-medio);
+        }
+
+        .cart-item-img {
+            width: 100px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--marrom-escuro);
+        }
+
+        .cart-item-details {
+            color: var(--marrom-claro);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .cart-item-price {
+            font-weight: 700;
+            color: var(--vermelho-promocao);
+            font-size: 18px;
+        }
+
+        .cart-item-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .quantity-control {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .quantity-btn {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 1px solid var(--bege-escuro);
+            background: var(--branco);
+            color: var(--marrom-claro);
+            cursor: pointer;
+            transition: var(--transicao);
+        }
+
+        .quantity-btn:hover {
+            background: var(--marrom-medio);
+            color: var(--branco);
+            border-color: var(--marrom-medio);
+        }
+
+        .quantity {
+            font-weight: 600;
+            min-width: 30px;
+            text-align: center;
+        }
+
+        .remove-item {
+            color: var(--marrom-claro);
+            cursor: pointer;
+            transition: var(--transicao);
+            font-size: 18px;
+        }
+
+        .remove-item:hover {
+            color: #e74c3c;
+        }
+
+        .cart-footer {
+            padding: 30px;
+            border-top: 1px solid var(--bege-medio);
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .cart-total span {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--marrom-escuro);
+        }
+
+        .savings-badge {
+            background: var(--verde-promocao);
+            color: var(--branco);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 10px;
+            display: inline-block;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(45deg, var(--marrom-medio), var(--marrom-claro));
+            color: var(--branco);
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 18px;
+            cursor: pointer;
+            transition: var(--transicao);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .checkout-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(139, 111, 71, 0.3);
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(26, 26, 26, 0.5);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transicao);
+            backdrop-filter: blur(5px);
+        }
+
+        .overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Formulário de Finalização Premium */
+        .checkout-modal {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            width: 90%;
+            max-width: 600px;
+            background: var(--branco);
+            border-radius: var(--borda-arredondada);
+            padding: 50px;
+            z-index: 1100;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: var(--sombra-intensa);
+        }
+
+        .checkout-modal.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .checkout-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .checkout-header h3 {
+            font-size: 32px;
+            color: var(--marrom-escuro);
+            margin-bottom: 15px;
+        }
+
+        .checkout-header p {
+            color: var(--marrom-claro);
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            flex: 1;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--marrom-escuro);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 18px 20px;
+            border: 2px solid var(--bege-medio);
+            border-radius: 12px;
+            font-size: 16px;
+            transition: var(--transicao);
+            background: var(--bege-claro);
+        }
+
+        .form-control:focus {
+            border-color: var(--marrom-medio);
+            outline: none;
+            background: var(--branco);
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        /* Footer Luxuoso */
+        .footer-luxe {
+            background: var(--marrom-escuro);
+            color: var(--bege-claro);
+            padding: 100px 0 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-luxe::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(45deg, var(--marrom-medio), var(--marrom-claro));
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 50px;
+            margin-bottom: 70px;
+        }
+
+        .footer-logo {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .footer-logo h2 {
+            font-size: 32px;
+            color: var(--bege-claro);
+            margin-bottom: 0;
+        }
+
+        .footer-logo p {
+            color: var(--bege-escuro);
+            line-height: 1.6;
+        }
+
+        .footer-column h4 {
+            font-size: 20px;
+            margin-bottom: 25px;
+            color: var(--bege-claro);
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-column h4::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--marrom-medio);
+            left: 0;
+            bottom: 0;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: var(--bege-escuro);
+            text-decoration: none;
+            transition: var(--transicao);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        .footer-links a:hover {
+            color: var(--bege-claro);
+            gap: 15px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(245, 241, 232, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--bege-claro);
+            font-size: 18px;
+            transition: var(--transicao);
+            text-decoration: none;
+        }
+
+        .social-icon:hover {
+            background: var(--marrom-medio);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 50px;
+            border-top: 1px solid rgba(245, 241, 232, 0.1);
+            color: var(--bege-escuro);
+            font-size: 14px;
+        }
+
+        /* Animações */
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes loading {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+
+        /* Responsividade */
+        @media (max-width: 1200px) {
+            .hero-title {
+                font-size: 54px;
+            }
+            
+            .hero-visual {
+                height: 600px;
+            }
+            
+            .categories-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .promo-banner {
+                font-size: 14px;
+                padding: 10px 0;
+            }
+            
+            .header-luxe {
+                top: 35px;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-content {
+                width: 100%;
+                padding-right: 0;
+                margin-bottom: 60px;
+            }
+            
+            .hero-visual {
+                width: 80%;
+                height: 500px;
+            }
+            
+            .hero-btns {
+                justify-content: center;
+            }
+            
+            .categories-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .cart-sidebar {
+                width: 100%;
+                right: -100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .promo-banner {
+                font-size: 12px;
+            }
+            
+            .header-luxe {
+                top: 30px;
+            }
+            
+            .hero-title {
+                font-size: 42px;
+            }
+            
+            .hero-promo {
+                font-size: 20px;
+            }
+            
+            .hero-subtitle {
+                font-size: 18px;
+            }
+            
+            .hero-visual {
+                width: 100%;
+                height: 400px;
+            }
+            
+            .section-title h2 {
+                font-size: 36px;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .checkout-modal {
+                padding: 30px;
+            }
+            
+            .cart-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .cart-item-img {
+                width: 100%;
+                height: 200px;
+            }
+            
+            .cart-item-actions {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 36px;
+            }
+            
+            .hero-promo {
+                font-size: 18px;
+                padding: 8px 20px;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .checkout-modal {
+                padding: 20px;
+            }
+            
+            .discount-price {
+                font-size: 24px;
+            }
+        }
+
+        /* Menu Mobile */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100vh;
+            background: var(--branco);
+            z-index: 1100;
+            transition: left 0.5s ease;
+            display: flex;
+            flex-direction: column;
+            padding: 100px 40px 40px;
+        }
+
+        .mobile-menu.active {
+            left: 0;
+        }
+
+        .mobile-menu-header {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+        }
+
+        .close-mobile-menu {
+            font-size: 30px;
+            color: var(--marrom-escuro);
+            cursor: pointer;
+        }
+
+        .mobile-nav-links {
+            list-style: none;
+            margin-bottom: 50px;
+        }
+
+        .mobile-nav-links li {
+            margin-bottom: 30px;
+        }
+
+        .mobile-nav-links a {
+            font-size: 24px;
+            color: var(--marrom-escuro);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transicao);
+            cursor: pointer;
+        }
+
+        .mobile-nav-links a:hover {
+            color: var(--marrom-medio);
+            padding-left: 10px;
+        }
+
+        .mobile-menu-footer {
+            margin-top: auto;
+        }
+
+        /* Notificações */
+        .notification {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--marrom-medio);
+            color: var(--branco);
+            padding: 20px 30px;
+            border-radius: 12px;
+            box-shadow: var(--sombra-intensa);
+            z-index: 10000;
+            transform: translateX(150%);
+            transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            max-width: 350px;
+        }
+
+        .notification.active {
+            transform: translateX(0);
+        }
+
+        .notification-content {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .notification-icon {
+            font-size: 24px;
+        }
+
+        /* Modal de Visualização Rápida */
+        .quick-view-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+
+        .quick-view-content {
+            background: var(--branco);
+            border-radius: var(--borda-arredondada);
+            width: 90%;
+            max-width: 900px;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        .quick-view-header {
+            padding: 20px 30px;
+            border-bottom: 1px solid var(--bege-medio);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .quick-view-header h3 {
+            font-size: 24px;
+            color: var(--marrom-escuro);
+        }
+
+        .close-quick-view {
+            font-size: 30px;
+            color: var(--marrom-claro);
+            cursor: pointer;
+            transition: var(--transicao);
+        }
+
+        .close-quick-view:hover {
+            color: var(--marrom-escuro);
+        }
+
+        .quick-view-body {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            padding: 30px;
+        }
+
+        .quick-view-image {
+            height: 400px;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        .quick-view-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .quick-view-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .quick-view-price-container {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .quick-view-original-price {
+            font-size: 20px;
+            color: var(--marrom-claro);
+            text-decoration: line-through;
+        }
+
+        .quick-view-discount-price {
+            font-size: 32px;
+            color: var(--vermelho-promocao);
+            font-weight: 700;
+        }
+
+        .quick-view-description {
+            color: var(--marrom-escuro);
+            line-height: 1.6;
+        }
+
+        .quick-view-sizes {
+            margin-top: 20px;
+        }
+
+        .quick-view-sizes p {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--marrom-escuro);
+        }
+
+        .size-tag {
+            display: inline-block;
+            padding: 8px 15px;
+            margin: 5px;
+            background: var(--bege-claro);
+            border-radius: 20px;
+            color: var(--marrom-escuro);
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .quick-view-body {
+                grid-template-columns: 1fr;
+            }
+            
+            .quick-view-image {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner de Promoção -->
+    <div class="promo-banner">
+        <i class="fas fa-fire"></i> PROMOÇÃO RELÂMPAGO! DESCONTOS DE ATÉ 50% EM TODAS AS ROUPAS!
+    </div>
+
+    <!-- Header Premium -->
+    <header class="header-luxe">
+        <div class="container">
+            <nav class="nav-container">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Luna Wear</h1>
+                        <span>BY.LUNAWEAR</span>
+                    </div>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#categorias">Coleções</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <div class="cart-icon-wrapper" id="open-cart">
+                        <i class="fas fa-shopping-bag cart-icon"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <div class="mobile-menu-btn" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="close-mobile-menu" id="close-mobile-menu">
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+        
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#categorias">Coleções</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+        
+        <div class="mobile-menu-footer">
+            <p>Juiz de Fora - MG</p>
+        </div>
+    </div>
+
+    <!-- Hero Section Corrigida -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Moda com Alma, Estilo com História</h1>
+                    <div class="hero-promo">ATÉ 50% OFF EM TODA A LOJA!</div>
+                    <p class="hero-subtitle">Descubra peças exclusivas com descontos de até 50%! Conforto, elegância e personalidade por preços especiais.</p>
+                    <div class="hero-btns">
+                        <a href="#produtos" class="btn btn-primary">
+                            <i class="fas fa-shopping-bag"></i> Comprar Agora
+                        </a>
+                        <a href="#categorias" class="btn btn-outline">
+                            <i class="fas fa-star"></i> Ver Coleções
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="hero-slider">
+                        <div class="slide active">
+                            <img src="imagens/roupa1.jpg" alt="Modelo Luna Wear" class="slide-img">
+                            <div class="slide-overlay"></div>
+                        </div>
+                        <div class="slide">
+                            <img src="imagens/roupa2.png" alt="Modelo Luna Wear" class="slide-img">
+                            <div class="slide-overlay"></div>
+                        </div>
+                        <div class="slide">
+                            <img src="imagens/roupa3.png" alt="Modelo Luna Wear" class="slide-img">
+                            <div class="slide-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorias Interativas -->
+    <section class="categories-section" id="categorias">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossas Coleções</h2>
+                <p>Cada peça com descontos especiais! Aproveite essas oportunidades únicas</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="imagens/modelo 2.jpg" alt="Moda Feminina" class="category-img">
+                    <div class="category-info">
+                        <h3>Feminino</h3>
+                        <p>Elegância e sofisticação com descontos de até 50% em todas as peças</p>
+                        <a class="category-link" data-category="feminino">
+                            Explorar
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <img src="imagens/homen modelo.jpg" alt="Moda Masculina" class="category-img">
+                    <div class="category-info">
+                        <h3>Masculino</h3>
+                        <p>Estilo atemporal com descontos especiais para o homem contemporâneo</p>
+                        <a class="category-link" data-category="masculino">
+                            Explorar
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <img src="imagens/criançamodelo.jpg" alt="Moda Infantil" class="category-img">
+                    <div class="category-info">
+                        <h3>Infantil</h3>
+                        <p>Conforto e diversão por preços especiais</p>
+                        <a class="category-link" data-category="infantil">
+                            Explorar
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos Premium -->
+    <section class="products-section" id="produtos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Todos com Descontos Especiais!</h2>
+                <p>Aproveite essas promoções exclusivas em todas as nossas peças</p>
+            </div>
+            
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="feminino">Feminino</button>
+                <button class="filter-btn" data-filter="masculino">Masculino</button>
+                <button class="filter-btn" data-filter="infantil">Infantil</button>
+            </div>
+            
+            <div class="products-grid" id="products-container">
+                <!-- Produtos serão inseridos via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section class="categories-section" id="sobre">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre a Luna Wear</h2>
+                <p>Qualidade com descontos especiais de até 50%</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-info" style="height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h3>Promoção Especial</h3>
+                        <p>Estamos comemorando nosso início com promoções únicas! Todas as peças com descontos de até 50% por tempo limitado.</p>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-info" style="height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h3>Qualidade Garantida</h3>
+                        <p>Mesmo com os descontos, mantemos o mesmo padrão de qualidade em materiais, acabamento e design.</p>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-info" style="height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <h3>Oportunidade Única</h3>
+                        <p>Não perca essa chance de adquirir peças Luna Wear por preços especiais. Ofertas por tempo limitado!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrinho Flutuante -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <div class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            <p id="empty-cart-message" style="text-align: center; padding: 50px 20px; color: var(--marrom-claro);">Seu carrinho está vazio</p>
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">R$ 0,00</span>
+            </div>
+            <div id="savings-info" style="display: none;">
+                <div class="savings-badge">
+                    <i class="fas fa-piggy-bank"></i> Você economizou: <span id="total-savings">R$ 0,00</span>
+                </div>
+            </div>
+            <button class="checkout-btn" id="checkout-btn" style="display: none;">
+                <i class="fab fa-whatsapp"></i> Finalizar pelo WhatsApp
+            </button>
+        </div>
+    </div>
+    
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Formulário de Finalização -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="checkout-header">
+            <h3>Finalizar Pedido</h3>
+            <p>Preencha seus dados para enviarmos o pedido via WhatsApp</p>
+        </div>
+        
+        <form id="checkout-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Nome Completo</label>
+                    <input type="text" id="name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">WhatsApp</label>
+                    <input type="tel" id="phone" class="form-control" required>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="address">Endereço Completo</label>
+                <textarea id="address" class="form-control" rows="3" required></textarea>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="city">Cidade</label>
+                    <input type="text" id="city" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="state">Estado</label>
+                    <select id="state" class="form-control" required>
+                        <option value="">Selecione...</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="PR">Paraná</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="payment">Forma de Pagamento</label>
+                <select id="payment" class="form-control" required>
+                    <option value="">Selecione...</option>
+                    <option value="PIX">PIX</option>
+                    <option value="Cartão">Cartão de Crédito</option>
+                    <option value="Dinheiro">Dinheiro na Entrega</option>
+                </select>
+            </div>
+            
+            <div class="form-actions">
+                <button type="button" class="btn btn-outline" id="cancel-checkout">Cancelar</button>
+                <button type="submit" class="btn btn-primary">Enviar Pedido</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Footer Luxuoso -->
+    <footer class="footer-luxe" id="contato">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Luna Wear</h2>
+                    <p>Moda com alma para toda a família. Juiz de Fora - MG. Promoção de até 50% OFF em toda a loja!</p>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/by.lunawear" class="social-icon" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/5532984762584" class="social-icon" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:contato@lunawear.com" class="social-icon">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Loja</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="#categorias"><i class="fas fa-chevron-right"></i> Coleções</a></li>
+                        <li><a href="#produtos"><i class="fas fa-chevron-right"></i> Produtos</a></li>
+                        <li><a href="#sobre"><i class="fas fa-chevron-right"></i> Sobre</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Ajuda</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contato"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                        <li><a href="https://wa.me/5532984762584" target="_blank"><i class="fas fa-chevron-right"></i> WhatsApp</a></li>
+                        <li><a href="#contato"><i class="fas fa-chevron-right"></i> Trocas e Devoluções</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contato</h4>
+                    <ul class="footer-links">
+                        <li><a><i class="fas fa-map-marker-alt"></i> Juiz de Fora - MG</a></li>
+                        <li><a><i class="fas fa-fire"></i> PROMOÇÃO: ATÉ 50% OFF!</a></li>
+                        <li><a href="mailto:contato@lunawear.com"><i class="fas fa-envelope"></i> contato@lunawear.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Saomi Hi Tecnology. Todos os direitos reservados.</p>
+                <p>by.lunawear | Juiz de Fora - MG | Promoção válida por tempo limitado</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notificação -->
+    <div class="notification" id="notification">
+        <div class="notification-content">
+            <div class="notification-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="notification-text">
+                <p id="notification-message">Produto adicionado ao carrinho!</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Dados dos produtos premium - COM PREÇOS ORIGINAIS E COM DESCONTO
+        const products = [
+            {
+                id: 1,
+                name: "Body Estampado",
+                originalPrice: 179.80,
+                price: 89.90,
+                image: "imagens/roupa1.jpg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Body cortado em V, estampado. Original: R$ 179,80"
+            },
+            {
+                id: 2,
+                name: "Macacão Jeans",
+                originalPrice: 279.80,
+                price: 159.90,
+                image: "imagens/roupa2.png",
+                category: "feminino",
+                sizes: ["P"],
+                description: "Macacão Jeans, com decote em Ziper. Original: R$ 279,80"
+            },
+            {
+                id: 3,
+                name: "Vestido Social Preto Metálico",
+                originalPrice: 379.80,
+                price: 189.90,
+                image: "imagens/roupa3.png",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Vestido Social Preto com pontos metálizados. Original: R$ 379,80"
+            },
+            {
+                id: 4,
+                name: "Vestido Social Verde e Preto",
+                originalPrice: 379.80,
+                price: 189.90,
+                image: "imagens/roupa4.png",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Vestido Social verde e preto. Original: R$ 379,80"
+            },
+            {
+                id: 5,
+                name: "Blusa Manga longa vermelha",
+                originalPrice: 139.80,
+                price: 69.90,
+                image: "imagens/roupa5.jpg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Blusa Manga longa vermelha com renda. Original: R$ 139,80"
+            },
+            {
+                id: 6,
+                name: "Saia Preta",
+                originalPrice: 99.80,
+                price: 69.90,
+                image: "imagens/roupa6.png",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Saia preta com ziper frontal. Original: R$ 99,80"
+            },
+            {
+                id: 7,
+                name: "Vestido Social Preto midi",
+                originalPrice: 259.80,
+                price: 129.90,
+                image: "imagens/roupa7.jpg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Vestido social preto midi. Original: R$ 259,80"
+            },
+            {
+                id: 8,
+                name: "Vestido Preto",
+                originalPrice: 69.80,
+                price: 49.90,
+                image: "imagens/roupa8.jpg",
+                category: "feminino",
+                sizes: ["P"],
+                description: "Vestido preto com manga longa em renda. Original: R$ 69,80"
+            },
+            {
+                id: 9,
+                name: "Blusa de Frio verde",
+                originalPrice: 119.80,
+                price: 79.90,
+                image: "imagens/roupa9.jpg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Blusa de frio lisa verde. Original: R$ 119,80"
+            },
+            {
+                id: 10,
+                name: "Body verde decotado",
+                originalPrice: 99.80,
+                price: 69.90,
+                image: "imagens/roupa10.jpg",
+                category: "feminino",
+                sizes: ["P"],
+                description: "Body decotado verde. Original: R$ 99,90"
+            },
+            {
+                id: 11,
+                name: "Calça Branca Patalona",
+                originalPrice: 179.80,
+                price: 89.90,
+                image: "imagens/roupa11.jpeg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Calça Patalona Branca. Original: R$ 179,80"
+            },
+            {
+                id: 12,
+                name: "Body Rosa",
+                originalPrice: 79.80,
+                price: 59.90,
+                image: "imagens/roupa12.jpg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Body com detalhes em renda. Original: R$ 79,80"
+            },
+            {
+                id: 13,
+                name: "Macacão com saia de treino vermelha",
+                originalPrice: 99.80,
+                price: 69.90,
+                image: "imagens/roupa13.png",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Macacão de treino vermelho. Original: R$ 99,90"
+            },
+            {
+                id: 14,
+                name: "Conjunto Camisa Verde e Saia Jeans",
+                originalPrice: 159.90,
+                price: 89.90,
+                image: "imagens/roupa14.jpeg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Conjunto Camisa verde e saia Jeans. Original: R$ 159,90"
+            },
+            {
+                id: 15,
+                name: "Camiseta Estampada",
+                originalPrice: 59.90,
+                price: 29.95,
+                image: "imagens/roupa15.jpg",
+                category: "infantil",
+                sizes: ["8 anos"],
+                description: "Camiseta estampada infantil. Original: R$ 59,90"
+            },
+            {
+                id: 16,
+                name: "Bermuda Vermelha Treino",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa16.jpg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Bermuda vermelha de treino. Original: R$ 79,90"
+            },
+            {
+                id: 17,
+                name: "Calça Legging Vermelha Bolso Lateral",
+                originalPrice: 99.90,
+                price: 49.95,
+                image: "imagens/roupa17.jpg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Calça legging de academia. Original: R$ 99,90"
+            },
+            {
+                id: 18,
+                name: "Camisa Azul, pequeno decote frontal",
+                originalPrice: 39.90,
+                price: 19.95,
+                image: "imagens/roupa18.jpg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Camisa Azul, pequeno decote frontal. Original: R$ 39,90"
+            },
+            {
+                id: 19,
+                name: "Vestido Rosa Ursinhos Feminino",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa19.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Vestido Rosa Ursinhos Feminino. Original: R$ 79,90"
+            },
+            {
+                id: 20,
+                name: "Conjunto masculino infantil Explorer",
+                originalPrice: 89.90,
+                price: 49.95,
+                image: "imagens/roupa20.jpeg",
+                category: "infantil",
+                sizes: ["8 anos"],
+                description: "Conjunto masculino inafantil Explorer. Original: R$ 49,95"
+            },
+            {
+                id: 21,
+                name: "Conjunto Moletom infantil Rosa Be Kind",
+                originalPrice: 99.90,
+                price: 59.95,
+                image: "imagens/roupa21.jpeg",
+                category: "infantil",
+                sizes: ["1 ano"],
+                description: "Conjunto infantil Rosa Be Kind. Original: R$ 99,90"
+            },
+            {
+                id: 22,
+                name: "Conjunto infantil Moletom Vermelho",
+                originalPrice: 99.90,
+                price: 69.95,
+                image: "imagens/roupa22.jpeg",
+                category: "infantil",
+                sizes: ["8 anos"],
+                description: "Conjunto infantil Moletom Vermelh. Original: R$ 99,90"
+            },
+            {
+                id: 23,
+                name: "Camiseta masculina Folhas",
+                originalPrice: 59.90,
+                price: 29.95,
+                image: "imagens/roupa23.jpeg",
+                category: "infantil",
+                sizes: ["6 anos"],
+                description: "Camiseta masculina Folhas. Original: R$ 59,90"
+            },
+            {
+                id: 24,
+                name: "Vestido Laranja Feminino",
+                originalPrice: 59.90,
+                price: 39.95,
+                image: "imagens/roupa24.jpeg",
+                category: "infantil",
+                sizes: ["6 anos"],
+                description: "Vestido Laranja Feminino. Original: R$ 59,90"
+            },
+            {
+                id: 25,
+                name: "Conjunto Top e Short Azul Infantil Feminino",
+                originalPrice: 79.90,
+                price: 49.95,
+                image: "imagens/roupa25.jpeg",
+                category: "infantil",
+                sizes: ["5 anos"],
+                description: "Conjunto Top e Short Azul Infantil Feminino. Original: R$ 79,90"
+            },
+            {
+                id: 26,
+                name: "Short Azul Academia com Bolsos Laterais",
+                originalPrice: 79.90,
+                price: 49.95,
+                image: "imagens/roupa26.jpeg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Short Azul Academia com Bolsos Laterais. Original: R$ 79,90"
+            },
+            {
+                id: 27,
+                name: "Conjunto Short e Cropped",
+                originalPrice: 119.90,
+                price: 89.95,
+                image: "imagens/roupa27.jpeg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Conjunto Short e Cropped. Original: R$ 89,95"
+            },
+            {
+                id: 28,
+                name: "Vestido Rosa e Laranja",
+                originalPrice: 99.90,
+                price: 69.95,
+                image: "imagens/roupa28.jpeg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Vestido Rosa e Laranja. Original: R$ 99,90"
+            },
+            {
+                id: 29,
+                name: "Blusa Manga Longa, Manga Transparente",
+                originalPrice: 89.90,
+                price: 69.95,
+                image: "imagens/roupa29.jpeg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Blusa Manga Longa, Manga Transparente. Original: R$ 89,90"
+            },
+            {
+                id: 30,
+                name: "Camiseta Patolina infantil feminina",
+                originalPrice: 59.90,
+                price: 39.95,
+                image: "imagens/roupa30.jpeg",
+                category: "infantil",
+                sizes: ["5 anos"],
+                description: "Camiseta Patolina infantil feminina. Original: R$ 59,90"
+            },
+            {
+                id: 31,
+                name: "Short Infantil unissex",
+                originalPrice: 20.90,
+                price: 15.90,
+                image: "imagens/roupa31.jpeg",
+                category: "infantil",
+                sizes: ["3 anos"],
+                description: "Short Infantil unissex. Original: R$ 20,90"
+            },
+            {
+                id: 32,
+                name: "Mini Camisa Infantil Melancia",
+                originalPrice: 19.90,
+                price: 15.90,
+                image: "imagens/roupa32.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Mini Camisa Infantil Melancia. Original: R$ 19,90"
+            },
+            {
+                id: 33,
+                name: "Camisa Vermelha Infantil Feminina",
+                originalPrice: 39.90,
+                price: 19.95,
+                image: "imagens/roupa33.jpeg",
+                category: "infantil",
+                sizes: ["3 anos"],
+                description: "Camisa Vermelha Infantil Feminina. Original: R$ 39,90"
+            },
+            {
+                id: 34,
+                name: "Vestido Midi Rosa infantil Feminino",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa34.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Vestido Midi Rosa infantil Feminino. Original: R$ 79,90"
+            },
+            {
+                id: 35,
+                name: "Blusa de Frio Flores infantil Feminino",
+                originalPrice: 59.90,
+                price: 29.95,
+                image: "imagens/roupa35.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Blusa de Frio Flores infantil Feminino. Original: R$ 59,90"
+            },
+            {
+                id: 36,
+                name: "Short Praia Vermelho Amarração lateral",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa36.jpeg",
+                category: "feminino",
+                sizes: ["P"],
+                description: "Short Praia Vermelho Amarração lateral. Original: R$ 39,90"
+            },
+            {
+                id: 37,
+                name: "Conjunto Moletom Infantil masculino",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa37.jpeg",
+                category: "infantil",
+                sizes: ["8 anos"],
+                description: "Conjunto Moletom Infantil masculino. Original: R$ 79,90"
+            },
+            {
+                id: 38,
+                name: "Camisa infantil feminina Azul desenhos",
+                originalPrice: 49.90,
+                price: 29.95,
+                image: "imagens/roupa38.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Camisa infantil feminina Azul desenhos. Original: R$ 49,90"
+            },
+             {
+                id: 39,
+                name: "Luva infantil",
+                originalPrice: 29.90,
+                price: 15.95,
+                image: "imagens/roupa39.jpeg",
+                category: "infatil",
+                sizes: ["2 anos"],
+                description: "Luva infantil. Original: R$ 29,90"
+            },
+             {
+                id: 40,
+                name: "Short Rosa Infantil Moletom",
+                originalPrice: 39.90,
+                price: 19.95,
+                image: "imagens/roupa40.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Short Rosa Infantil Moletom. Original: R$ 39,90"
+            },
+             {
+                id: 41,
+                name: "Blusa de Frio lhama",
+                originalPrice: 49.90,
+                price: 29.95,
+                image: "imagens/roupa41.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Blusa de Frio lhama. Original: R$ 49,80"
+            },
+             {
+                id: 42,
+                name: "Mini Camiseta infantil Feminina Laço",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa42.jpeg",
+                category: "feminino",
+                sizes: ["4 anos"],
+                description: "Mini Camiseta infantil Feminina Laço. Original: R$ 79,90"
+            },
+             {
+                id: 43,
+                name: "Blusa de Moletom Good Mood",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa43.jpeg",
+                category: "feminino",
+                sizes: ["5 anos"],
+                description: "Blusa de Moletom Good Mood. Original: R$ 79,90"
+            },
+             {
+                id: 44,
+                name: "Camisa Masculina Game",
+                originalPrice: 59.90,
+                price: 39.95,
+                image: "imagens/roupa44.jpeg",
+                category: "infantil",
+                sizes: ["8 anos"],
+                description: "Camisa Masculina Game. Original: R$ 59,90"
+            },
+             {
+                id: 45,
+                name: "Camisa Masculina Infantil Hugo Boss",
+                originalPrice: 59.90,
+                price: 39.95,
+                image: "imagens/roupa45.jpeg",
+                category: "infantil",
+                sizes: ["8 anos"],
+                description: "camisa Masculina Infantil Hugo Boss. Original: R$ 59,90"
+            },
+             {
+                id: 46,
+                name: "Conjunto Infantil Feminino Unicorn",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa46.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Conjunto Infantil Feminino Unicorn. Original: R$ 79,90"
+            },
+             {
+                id: 47,
+                name: "Blusa de Frio Moleton fashion",
+                originalPrice: 39.90,
+                price: 19.95,
+                image: "imagens/roupa47.jpeg",
+                category: "infantil",
+                sizes: ["3 anos"],
+                description: "Calça legging de academia. Original: R$ 39,90"
+            },
+             {
+                id: 48,
+                name: "Conjunto Short e Camisa Unissex Hakuna Matata",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa48.jpeg",
+                category: "feminino",
+                sizes: ["P"],
+                description: "Conjunto Short e Camisa Unissex Hakuna Matata. Original: R$ 79,90"
+            },
+             {
+                id: 49,
+                name: "Conjunto Moletom Rosa",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa49.jpeg",
+                category: "feminino",
+                sizes: ["P"],
+                description: "Conjunto Moletom Rosa. Original: R$ 79,90"
+            },
+             {
+                id: 50,
+                name: "Blusa de Frio Feminina Donnuts",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa50.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Blusa de Frio Feminina Donnuts. Original: R$ 79,90"
+            },
+             {
+                id: 51,
+                name: "Camiseta Infantil Feminina",
+                originalPrice: 29.90,
+                price: 15.90,
+                image: "imagens/roupa51.jpeg",
+                category: "infantil",
+                sizes: ["2"],
+                description: "Camiseta Infantil Feminina. Original: R$ 29,90"
+            },
+             {
+                id: 52,
+                name: "Short Infantil Unissex",
+                originalPrice: 20.90,
+                price: 15.90,
+                image: "imagens/roupa52.jpeg",
+                category: "infantil",
+                sizes: ["2 anos"],
+                description: "Short Infantil Unissex. Original: R$ 20,90"
+            },
+             {
+                id: 53,
+                name: "Blusa Rosa de Moletom",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa53.jpeg",
+                category: "feminino",
+                sizes: ["4 anos"],
+                description: "Blusa Rosa de Moletom. Original: R$ 79,90"
+            },
+             {
+                id: 54,
+                name: "Vestido Rosa Hello Kitty",
+                originalPrice: 49.90,
+                price: 19.90,
+                image: "imagens/roupa54.jpeg",
+                category: "infantil",
+                sizes: ["2 anos"],
+                description: "Vestido Rosa Hello Kitty. Original: R$ 49,90"
+            },
+             {
+                id: 55,
+                name: "Camisa infantil Rosa Be Capy",
+                originalPrice: 29.90,
+                price: 19.90,
+                image: "imagens/roupa55.jpeg",
+                category: "infantil",
+                sizes: ["2 anos"],
+                description: "Camisa infantil rosa Be Capy. Original: R$ 29,90"
+            },
+            {
+                id: 56,
+                name: "Conjunto Masculino Laranja Infantil Holiday",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa56.jpeg",
+                category: "infantil",
+                sizes: ["5 anos"],
+                description: "Legging Vermelha academia. Original: R$ 79,90"
+            },
+             {
+                id: 57,
+                name: "Legging Vermelha academia",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa57.jpeg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Legging Vermelha academia. Original: R$ 79,90"
+            },
+             {
+                id: 58,
+                name: "Conjunto Infantil Masculino Verde",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa58.jpeg",
+                category: "infantil",
+                sizes: ["4 anos"],
+                description: "Conjunto Infantil Masculino Verde. Original: R$79,90"
+            },
+             {
+                id: 59,
+                name: "Biquini Feminino Preto",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa59.jpeg",
+                category: "feminino",
+                sizes: ["P"],
+                description: "Biquini Feminino Preto. Original: R$ 79,90"
+            },
+             {
+                id: 60,
+                name: "Camiseta roxa infantil Fun Day!",
+                originalPrice: 39.90,
+                price: 19.90,
+                image: "imagens/roupa60.jpeg",
+                category: "infantil",
+                sizes: ["3 anos"],
+                description: "Camiseta roxa infantil Fun Day!. Original: R$ 39,90"
+            },
+             {
+                id: 61,
+                name: "Cropped Manga Longa Vermelho",
+                originalPrice: 79.90,
+                price: 39.95,
+                image: "imagens/roupa61.jpeg",
+                category: "feminino",
+                sizes: ["M"],
+                description: "Crooped decote em V vermelho, manga longa. Original: R$ 79,90"
+            },
+        ];
+
+        // Calcular descontos para cada produto
+        products.forEach(product => {
+            const discountPercentage = ((product.originalPrice - product.price) / product.originalPrice * 100).toFixed(0);
+            product.discount = parseInt(discountPercentage);
+        });
+
+        // Estado da aplicação
+        let cart = [];
+        let selectedSizes = {};
+        let currentFilter = 'all';
+        let currentSlide = 0;
+
+        // Elementos do DOM
+        const productsContainer = document.getElementById('products-container');
+        const cartCount = document.querySelector('.cart-count');
+        const cartSidebar = document.getElementById('cart-sidebar');
+        const overlay = document.getElementById('overlay');
+        const openCartBtn = document.getElementById('open-cart');
+        const closeCartBtn = document.getElementById('close-cart');
+        const cartItemsContainer = document.getElementById('cart-items');
+        const cartTotal = document.getElementById('cart-total');
+        const emptyCartMessage = document.getElementById('empty-cart-message');
+        const checkoutBtn = document.getElementById('checkout-btn');
+        const checkoutModal = document.getElementById('checkout-modal');
+        const checkoutForm = document.getElementById('checkout-form');
+        const cancelCheckoutBtn = document.getElementById('cancel-checkout');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMobileMenuBtn = document.getElementById('close-mobile-menu');
+        const notification = document.getElementById('notification');
+        const notificationMessage = document.getElementById('notification-message');
+        const header = document.querySelector('.header-luxe');
+        const slides = document.querySelectorAll('.slide');
+        const savingsInfo = document.getElementById('savings-info');
+        const totalSavings = document.getElementById('total-savings');
+
+        // Inicializar a loja
+        function initStore() {
+            preloadImages();
+            renderProducts();
+            updateCart();
+            initHeroSlider();
+            setupEventListeners();
+            setupNavigation();
+            setupScrollEffects();
+            handleImageLoad();
+        }
+
+        // Pré-carregar imagens
+        function preloadImages() {
+            const images = [];
+            
+            products.forEach(product => {
+                if (product.image) images.push(product.image);
+            });
+            
+            // Imagens adicionais do site
+            const additionalImages = [
+                'imagens/modelo 2.jpg',
+                'imagens/homen modelo.jpg',
+                'imagens/criançamodelo.jpg'
+            ];
+            
+            images.push(...additionalImages);
+            
+            // Preload das imagens
+            images.forEach(src => {
+                const img = new Image();
+                img.src = src;
+            });
+        }
+
+        // Configurar navegação
+        function setupNavigation() {
+            // Navegação suave para todas as âncoras
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    
+                    // Se for um link interno (#)
+                    if (href !== '#' && href.startsWith('#')) {
+                        e.preventDefault();
+                        const targetId = href.substring(1);
+                        const targetElement = document.getElementById(targetId);
+                        
+                        if (targetElement) {
+                            // Fechar menu mobile se aberto
+                            closeMobileMenu();
+                            
+                            // Scroll suave para o elemento
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+            
+            // Links de categoria
+            document.querySelectorAll('.category-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const category = this.dataset.category;
+                    
+                    // Fechar menu mobile
+                    closeMobileMenu();
+                    
+                    // Rolar para produtos
+                    const produtosSection = document.getElementById('produtos');
+                    if (produtosSection) {
+                        window.scrollTo({
+                            top: produtosSection.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Ativar filtro correspondente
+                        filterBtns.forEach(btn => btn.classList.remove('active'));
+                        const targetFilter = document.querySelector(`.filter-btn[data-filter="${category}"]`);
+                        if (targetFilter) {
+                            targetFilter.classList.add('active');
+                            currentFilter = category;
+                            renderProducts();
+                        }
+                    }
+                });
+            });
+            
+            // Links do footer
+            document.querySelectorAll('.footer-links a').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href && href.startsWith('#')) {
+                        e.preventDefault();
+                        const targetId = href.substring(1);
+                        const targetElement = document.getElementById(targetId);
+                        
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+        }
+
+        // Configurar eventos
+        function setupEventListeners() {
+            openCartBtn.addEventListener('click', openCart);
+            closeCartBtn.addEventListener('click', closeCart);
+            overlay.addEventListener('click', () => {
+                closeCart();
+                closeCheckoutModal();
+                closeMobileMenu();
+                closeQuickViewModal();
+            });
+            checkoutBtn.addEventListener('click', openCheckoutModal);
+            cancelCheckoutBtn.addEventListener('click', closeCheckoutModal);
+            checkoutForm.addEventListener('submit', processCheckout);
+            
+            // Filtros
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    currentFilter = this.dataset.filter;
+                    renderProducts();
+                });
+            });
+            
+            // Menu mobile
+            mobileMenuBtn.addEventListener('click', openMobileMenu);
+            closeMobileMenuBtn.addEventListener('click', closeMobileMenu);
+            
+            // Links do menu mobile
+            document.querySelectorAll('.mobile-nav-links a').forEach(link => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+            
+            // Fechar com ESC
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeCart();
+                    closeCheckoutModal();
+                    closeMobileMenu();
+                    closeQuickViewModal();
+                }
+            });
+            
+            // Header scroll effect
+            window.addEventListener('scroll', handleScroll);
+        }
+
+        // Efeitos de scroll
+        function setupScrollEffects() {
+            // Animações ao scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animated');
+                    }
+                });
+            }, observerOptions);
+            
+            // Observar elementos para animação
+            document.querySelectorAll('.category-card, .product-card').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // Manipular scroll do header
+        function handleScroll() {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        }
+
+        // Slider do hero
+        function initHeroSlider() {
+            if (slides.length > 0) {
+                setInterval(() => {
+                    slides[currentSlide].classList.remove('active');
+                    currentSlide = (currentSlide + 1) % slides.length;
+                    slides[currentSlide].classList.add('active');
+                }, 5000);
+            }
+        }
+
+        // Gerenciar carregamento de imagens
+        function handleImageLoad() {
+            document.querySelectorAll('img').forEach(img => {
+                if (img.complete) {
+                    img.classList.add('loaded');
+                } else {
+                    img.addEventListener('load', function() {
+                        this.classList.add('loaded');
+                    });
+                    img.addEventListener('error', function() {
+                        console.error(`Erro ao carregar imagem: ${this.src}`);
+                        this.style.display = 'none';
+                    });
+                }
+            });
+        }
+
+        // Renderizar produtos
+        function renderProducts() {
+            productsContainer.innerHTML = '';
+            
+            const filteredProducts = currentFilter === 'all' 
+                ? products 
+                : products.filter(p => p.category === currentFilter);
+            
+            if (filteredProducts.length === 0) {
+                productsContainer.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 60px;">
+                        <h3 style="color: var(--marrom-claro); margin-bottom: 20px;">Nenhum produto encontrado nesta categoria</h3>
+                        <button class="filter-btn active" data-filter="all">Ver todos os produtos</button>
+                    </div>
+                `;
+                
+                productsContainer.querySelector('button').addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    document.querySelector('.filter-btn[data-filter="all"]').classList.add('active');
+                    currentFilter = 'all';
+                    renderProducts();
+                });
+                
+                return;
+            }
+            
+            filteredProducts.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                productCard.dataset.category = product.category;
+                
+                productCard.innerHTML = `
+                    <div class="product-badge">-${product.discount}%</div>
+                    <div class="product-img-container">
+                        <img src="${product.image}" alt="${product.name}" class="product-img" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn" data-product-id="${product.id}">
+                                <i class="fas fa-eye"></i> Visualizar
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">${product.name}</h3>
+                        <div class="price-container">
+                            <span class="original-price">De: R$ ${product.originalPrice.toFixed(2)}</span>
+                            <div class="discount-price">
+                                Por: R$ ${product.price.toFixed(2)}
+                                <span class="discount-tag">-${product.discount}%</span>
+                            </div>
+                        </div>
+                        <p style="color: var(--marrom-claro); font-size: 14px; margin-bottom: 15px;">${product.description}</p>
+                        <div class="product-sizes">
+                            ${product.sizes.map(size => `
+                                <button class="size-btn" data-product-id="${product.id}" data-size="${size}">${size}</button>
+                            `).join('')}
+                        </div>
+                        <button class="add-to-cart-btn" data-product-id="${product.id}">
+                            <i class="fas fa-shopping-bag"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                `;
+                
+                productsContainer.appendChild(productCard);
+            });
+            
+            // Re-aplicar carregamento de imagens
+            handleImageLoad();
+            
+            // Adicionar eventos aos botões
+            document.querySelectorAll('.size-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const productId = parseInt(this.dataset.productId);
+                    const size = this.dataset.size;
+                    
+                    // Remover seleção anterior
+                    document.querySelectorAll(`.size-btn[data-product-id="${productId}"]`).forEach(b => {
+                        b.classList.remove('active');
+                    });
+                    
+                    // Selecionar novo tamanho
+                    this.classList.add('active');
+                    selectedSizes[productId] = size;
+                });
+            });
+            
+            document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const productId = parseInt(this.dataset.productId);
+                    addToCart(productId);
+                });
+            });
+            
+            document.querySelectorAll('.quick-view-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const productId = parseInt(this.dataset.productId);
+                    quickViewProduct(productId);
+                });
+            });
+        }
+
+        // Visualização rápida do produto
+        function quickViewProduct(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            
+            // Fechar outros modais
+            closeCart();
+            closeCheckoutModal();
+            closeMobileMenu();
+            
+            // Criar modal de visualização rápida
+            const quickViewModal = document.createElement('div');
+            quickViewModal.className = 'quick-view-modal';
+            quickViewModal.innerHTML = `
+                <div class="quick-view-content">
+                    <div class="quick-view-header">
+                        <h3>${product.name}</h3>
+                        <span class="close-quick-view">&times;</span>
+                    </div>
+                    <div class="quick-view-body">
+                        <div class="quick-view-image">
+                            <img src="${product.image}" alt="${product.name}" loading="lazy">
+                        </div>
+                        <div class="quick-view-info">
+                            <div class="quick-view-price-container">
+                                <span class="quick-view-original-price">De: R$ ${product.originalPrice.toFixed(2)}</span>
+                                <span class="quick-view-discount-price">Por: R$ ${product.price.toFixed(2)}</span>
+                                <span class="discount-tag">-${product.discount}% OFF</span>
+                            </div>
+                            <p class="quick-view-description">${product.description}</p>
+                            <div class="quick-view-sizes">
+                                <p>Tamanhos disponíveis:</p>
+                                ${product.sizes.map(size => `
+                                    <span class="size-tag">${size}</span>
+                                `).join('')}
+                            </div>
+                            <button class="btn btn-primary add-from-quickview" data-product-id="${product.id}">
+                                <i class="fas fa-shopping-bag"></i> Adicionar ao Carrinho
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            document.body.appendChild(quickViewModal);
+            overlay.classList.add('active');
+            
+            // Eventos
+            quickViewModal.querySelector('.close-quick-view').addEventListener('click', closeQuickViewModal);
+            
+            quickViewModal.addEventListener('click', (e) => {
+                if (e.target === quickViewModal) {
+                    closeQuickViewModal();
+                }
+            });
+            
+            // Botão de adicionar ao carrinho
+            quickViewModal.querySelector('.add-from-quickview').addEventListener('click', function() {
+                if (!selectedSizes[productId]) {
+                    showNotification('Selecione um tamanho antes de adicionar ao carrinho', 'warning');
+                    return;
+                }
+                addToCart(productId);
+                closeQuickViewModal();
+            });
+        }
+
+        // Fechar modal de visualização rápida
+        function closeQuickViewModal() {
+            const modal = document.querySelector('.quick-view-modal');
+            if (modal) {
+                modal.remove();
+                overlay.classList.remove('active');
+            }
+        }
+
+        // Adicionar ao carrinho
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            
+            if (!selectedSizes[productId]) {
+                showNotification('Selecione um tamanho antes de adicionar ao carrinho', 'warning');
+                return;
+            }
+            
+            const existingItem = cart.find(item => 
+                item.id === productId && item.size === selectedSizes[productId]
+            );
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    ...product,
+                    size: selectedSizes[productId],
+                    quantity: 1
+                });
+            }
+            
+            updateCart();
+            showNotification(`${product.name} adicionado ao carrinho com ${product.discount}% OFF!`);
+            openCart();
+        }
+
+        // Remover do carrinho
+        function removeFromCart(productId, size) {
+            cart = cart.filter(item => !(item.id === productId && item.size === size));
+            updateCart();
+            showNotification('Item removido do carrinho');
+        }
+
+        // Atualizar quantidade
+        function updateQuantity(productId, size, change) {
+            const item = cart.find(item => item.id === productId && item.size === size);
+            if (!item) return;
+            
+            item.quantity += change;
+            
+            if (item.quantity < 1) {
+                removeFromCart(productId, size);
+            } else {
+                updateCart();
+            }
+        }
+
+        // Atualizar carrinho
+        function updateCart() {
+            // Atualizar contador
+            const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+            cartCount.textContent = totalItems;
+            
+            // Atualizar itens
+            cartItemsContainer.innerHTML = '';
+            
+            if (cart.length === 0) {
+                emptyCartMessage.style.display = 'block';
+                checkoutBtn.style.display = 'none';
+                savingsInfo.style.display = 'none';
+            } else {
+                emptyCartMessage.style.display = 'none';
+                checkoutBtn.style.display = 'flex';
+                savingsInfo.style.display = 'block';
+                
+                cart.forEach(item => {
+                    const cartItem = document.createElement('div');
+                    cartItem.className = 'cart-item';
+                    cartItem.innerHTML = `
+                        <img src="${item.image}" alt="${item.name}" class="cart-item-img" loading="lazy">
+                        <div class="cart-item-info">
+                            <h4 class="cart-item-title">${item.name}</h4>
+                            <p class="cart-item-details">Tamanho: ${item.size}</p>
+                            <p class="cart-item-price">R$ ${(item.price * item.quantity).toFixed(2)}</p>
+                            <p style="color: var(--verde-promocao); font-size: 12px; margin-bottom: 5px;">
+                                <i class="fas fa-piggy-bank"></i> Economizou: R$ ${((item.originalPrice - item.price) * item.quantity).toFixed(2)}
+                            </p>
+                            <div class="cart-item-actions">
+                                <div class="quantity-control">
+                                    <button class="quantity-btn" data-product-id="${item.id}" data-size="${item.size}" data-change="-1">-</button>
+                                    <span class="quantity">${item.quantity}</span>
+                                    <button class="quantity-btn" data-product-id="${item.id}" data-size="${item.size}" data-change="1">+</button>
+                                </div>
+                                <div class="remove-item" data-product-id="${item.id}" data-size="${item.size}">
+                                    <i class="fas fa-trash"></i>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    
+                    cartItemsContainer.appendChild(cartItem);
+                });
+                
+                // Eventos para controles de quantidade
+                document.querySelectorAll('.quantity-btn').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const productId = parseInt(this.dataset.productId);
+                        const size = this.dataset.size;
+                        const change = parseInt(this.dataset.change);
+                        updateQuantity(productId, size, change);
+                    });
+                });
+                
+                // Eventos para remover itens
+                document.querySelectorAll('.remove-item').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const productId = parseInt(this.dataset.productId);
+                        const size = this.dataset.size;
+                        removeFromCart(productId, size);
+                    });
+                });
+            }
+            
+            // Atualizar total
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            cartTotal.textContent = `R$ ${total.toFixed(2)}`;
+            
+            // Calcular economia total
+            const totalSavingsAmount = cart.reduce((sum, item) => 
+                sum + ((item.originalPrice - item.price) * item.quantity), 0
+            );
+            totalSavings.textContent = `R$ ${totalSavingsAmount.toFixed(2)}`;
+        }
+
+        // Abrir/fechar carrinho
+        function openCart() {
+            closeQuickViewModal();
+            cartSidebar.classList.add('active');
+            overlay.classList.add('active');
+        }
+
+        function closeCart() {
+            cartSidebar.classList.remove('active');
+            overlay.classList.remove('active');
+        }
+
+        // Abrir/fechar menu mobile
+        function openMobileMenu() {
+            mobileMenu.classList.add('active');
+            overlay.classList.add('active');
+        }
+
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('active');
+            overlay.classList.remove('active');
+        }
+
+        // Abrir/fechar checkout
+        function openCheckoutModal() {
+            if (cart.length === 0) {
+                showNotification('Adicione produtos ao carrinho antes de finalizar', 'warning');
+                return;
+            }
+            closeCart();
+            checkoutModal.classList.add('active');
+            overlay.classList.add('active');
+        }
+
+        function closeCheckoutModal() {
+            checkoutModal.classList.remove('active');
+            overlay.classList.remove('active');
+        }
+
+        // Processar checkout
+        function processCheckout(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const address = document.getElementById('address').value;
+            const city = document.getElementById('city').value;
+            const state = document.getElementById('state').value;
+            const payment = document.getElementById('payment').value;
+            
+            // Validar telefone
+            const phoneRegex = /^(\d{2})(\d{5})(\d{4})$/;
+            const cleanedPhone = phone.replace(/\D/g, '');
+            
+            if (cleanedPhone.length !== 11) {
+                showNotification('Por favor, insira um número de WhatsApp válido (DDD + 9 dígitos)', 'warning');
+                return;
+            }
+            
+            // Criar mensagem para WhatsApp
+            let message = `*🛍️ NOVO PEDIDO - LUNA WEAR*%0A%0A`;
+            message += `*🎉 PROMOÇÃO ATÉ 50% OFF!*%0A%0A`;
+            message += `*👤 Cliente:* ${name}%0A`;
+            message += `*📱 WhatsApp:* ${phone}%0A`;
+            message += `*📍 Endereço:* ${address} - ${city}/${state}%0A`;
+            message += `*💳 Pagamento:* ${payment}%0A%0A`;
+            message += `*📦 Itens do Pedido:*%0A%0A`;
+            
+            cart.forEach((item, index) => {
+                message += `*${index + 1}. ${item.name}*%0A`;
+                message += `   Tamanho: ${item.size} | Quantidade: ${item.quantity}%0A`;
+                message += `   Preço original: R$ ${item.originalPrice.toFixed(2)}%0A`;
+                message += `   Preço com ${item.discount}% OFF: R$ ${item.price.toFixed(2)}%0A`;
+                message += `   Economia: R$ ${((item.originalPrice - item.price) * item.quantity).toFixed(2)}%0A`;
+                message += `   Subtotal: R$ ${(item.price * item.quantity).toFixed(2)}%0A%0A`;
+            });
+            
+            // Calcular totais
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const totalSavingsAmount = cart.reduce((sum, item) => 
+                sum + ((item.originalPrice - item.price) * item.quantity), 0
+            );
+            
+            message += `*💰 Total com descontos: R$ ${total.toFixed(2)}*%0A`;
+            message += `*💵 Valor total economizado: R$ ${totalSavingsAmount.toFixed(2)}*%0A%0A`;
+            message += `_Pedido realizado através do site Luna Wear_%0A`;
+            message += `_by.lunawear | Juiz de Fora - MG_%0A`;
+            message += `_🎯 Promoção de até 50% OFF válida por tempo limitado!_`;
+            
+            // Número do WhatsApp
+            const whatsappNumber = "5532984762584";
+            const formattedPhone = cleanedPhone.replace(phoneRegex, "$1$2$3");
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${message}`;
+            
+            // Abrir WhatsApp
+            window.open(whatsappURL, '_blank');
+            
+            // Limpar carrinho
+            cart = [];
+            updateCart();
+            
+            // Fechar modal e resetar
+            closeCheckoutModal();
+            checkoutForm.reset();
+            
+            // Mostrar confirmação
+            showNotification('Pedido enviado com sucesso! Em breve entraremos em contato.', 'success');
+        }
+
+        // Mostrar notificação
+        function showNotification(text, type = 'success') {
+            notificationMessage.textContent = text;
+            
+            // Definir cor baseada no tipo
+            if (type === 'warning') {
+                notification.style.background = 'var(--marrom-claro)';
+            } else if (type === 'error') {
+                notification.style.background = '#e74c3c';
+            } else {
+                notification.style.background = 'var(--marrom-medio)';
+            }
+            
+            notification.classList.add('active');
+            
+            setTimeout(() => {
+                notification.classList.remove('active');
+            }, 3000);
+        }
+
+        // Inicializar quando o DOM estiver carregado
+        document.addEventListener('DOMContentLoaded', initStore);
+    </script>
+</body>
+</html>
